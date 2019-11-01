@@ -15,7 +15,7 @@ class User {
 * nazwy metod pisane z małej litery, kolejne słowa z dużej, powinny mieć formę czasownikową,
 `void changeUsername(String newName) {`
 * konstruktory powinny być deklarowane zawsze na początku, przed innymi metodami,
-`class MyNewClass {\ 
+`class MyNewClass {<br>
      MyNewClass() {`
 * nazwy pól prywatnych pisane ze znakiem "_" na początku,
 `private int _sum;`
