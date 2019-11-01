@@ -25,9 +25,11 @@ class User {
 ` if(a > 5) {
       doSomething();`
 * odstępy między liniami kodu zgodnie z uznaniem programisty, oddzielające logicznie powiązane części metod,
-`//one part
- 
- //second part`
+`
+//one part
+
+//second part
+`
 * nawiasy klamrowe stosowane przy każdej pętli lub wyrażeniu warunkowym,
 `if(a == b) {
     doSomething();
