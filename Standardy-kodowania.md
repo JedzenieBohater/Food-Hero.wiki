@@ -3,7 +3,9 @@
 ## Java
 
 * nazwy klas/zmiennych/pól/metod w języku angielskim,
-`class User {`
+`
+class User {
+`
 * nazwy klas pisane z dużej litery, kolejne słowa w nazwie także z dużej litery,
 `class MyNewClass {`
 * nazwy zmiennych pisane z małej litery, kolejne słowa w nazwie z dużej,
