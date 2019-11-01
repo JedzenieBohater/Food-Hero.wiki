@@ -6,25 +6,25 @@
 `
 class User {
 `
-* nazwy klas pisane z dużej litery, kolejne słowa w nazwie także z dużej litery,
-`class MyNewClass {`
-* nazwy zmiennych pisane z małej litery, kolejne słowa w nazwie z dużej,
-`int myVariable;`
-* nazwy stałych pisane wyłącznie dużymi literami,
-`const float PI = 3.14`;
-* nazwy metod pisane z małej litery, kolejne słowa z dużej, powinny mieć formę czasownikową,
-`void changeUsername(String newName) {`
-* konstruktory powinny być deklarowane zawsze na początku, przed innymi metodami,
-`class MyNewClass {<br>
-     MyNewClass() {`
-* nazwy pól prywatnych pisane ze znakiem "_" na początku,
-`private int _sum;`
-* odstępy (spacje) pomiędzy operatorami zgodne z automatyczną indentacją środowiska programistycznego,
-`_sum = a + b--;`
-* wcięcia po każdej instrukcji warunkowej/pętli -- pojedyncza tabulacja,
+* nazwy klas pisane z dużej litery, kolejne słowa w nazwie także z dużej litery,\
+`class MyNewClass {`\
+* nazwy zmiennych pisane z małej litery, kolejne słowa w nazwie z dużej,\
+`int myVariable;`\
+* nazwy stałych pisane wyłącznie dużymi literami,\
+`const float PI = 3.14`;\
+* nazwy metod pisane z małej litery, kolejne słowa z dużej, powinny mieć formę czasownikową,\
+`void changeUsername(String newName) {`\
+* konstruktory powinny być deklarowane zawsze na początku, przed innymi metodami,\
+`class MyNewClass {`\
+`     MyNewClass() {`\
+* nazwy pól prywatnych pisane ze znakiem "_" na początku,\
+`private int _sum;`\
+* odstępy (spacje) pomiędzy operatorami zgodne z automatyczną indentacją środowiska programistycznego,\
+`_sum = a + b--;`\
+* wcięcia po każdej instrukcji warunkowej/pętli -- pojedyncza tabulacja,\
 ` if(a > 5) {
       doSomething();`
-* odstępy między liniami kodu zgodnie z uznaniem programisty, oddzielające logicznie powiązane części metod,
+* odstępy między liniami kodu zgodnie z uznaniem programisty, oddzielające logicznie powiązane części metod,\
 `
 //one part
 
