@@ -16,6 +16,11 @@ class MyNewClass {
 ```
 int myVariable;
 ```
+* nazwy zmiennych powinny mieć formę podmiotową, zaś zmienne logiczne formę pytającą,
+```
+int myVariable;
+boolean isContainerEmpty;
+```
 * nazwy stałych pisane wyłącznie dużymi literami,
 ```
 const float PI = 3.14;
