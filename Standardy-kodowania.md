@@ -3,15 +3,7 @@
 ## Java
 
 * nazwy klas/zmiennych/pól/metod w języku angielskim,
-```
-class User {
-}
-```
 * nawiasy klamrowe rozpoczynają się w tej samej linii, co instrukcja z nimi związana,
-```
-class Repository {
-} 
-```
 * nazwy klas pisane z dużej litery, kolejne słowa w nazwie także z dużej litery,
 ```
 class MyNewClass {
