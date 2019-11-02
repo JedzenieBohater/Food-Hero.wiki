@@ -7,6 +7,11 @@
 class User {
 }
 ```
+* nawiasy klamrowe rozpoczynają się w tej samej linii, co instrukcja z nimi związana,
+```
+class Repository {
+} 
+```
 * nazwy klas pisane z dużej litery, kolejne słowa w nazwie także z dużej litery,
 ```
 class MyNewClass {
@@ -70,6 +75,16 @@ if(a == b) {
 //Ta instrukcja jest do poprawy
 ```
 ## JavaScript
+
+* nie należy używać operatorów "==" oraz "!=" do porównywania,
+```
+if(a === 5)
+```
+* w miarę możliwości należy deklarować zmienne za pomocą let lub const,
+```
+const PI = 3.14;
+```
+* zasady nazewnictwa, odstępów i indentacji takie same jak w Javie.
 
 ## SQL
 * polecenia języka SQL pisane dużymi literami,
