@@ -32,6 +32,11 @@ const float PI = 3.14;
 void changeUsername(String newName) {
 }
 ```
+* póla klasy powinny występować tuż pod deklaracją danej klasy, przed metodami,
+```
+class MyNewClass {
+   private int length;
+}
 * konstruktory powinny być deklarowane zawsze na początku, przed innymi metodami,
 ```
 class MyNewClass {
