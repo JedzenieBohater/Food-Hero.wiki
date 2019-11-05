@@ -9,6 +9,11 @@
 class MyNewClass {
 } 
 ```
+* nazwy interfejsów zaczynają się od "I",
+```
+interface IController {
+} 
+```
 * nazwy zmiennych pisane z małej litery, kolejne słowa w nazwie z dużej,
 ```
 int myVariable;
