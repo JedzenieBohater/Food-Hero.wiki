@@ -44,6 +44,10 @@ class MyNewClass {
    }
 }
 ```
+* implementacja klasycznych "getterów" i "setterów" zostaje zastąpiona automatyczną generacją przez Lomboka,
+```
+@Getter
+```
 * odstępy (spacje) pomiędzy operatorami zgodne z automatyczną indentacją środowiska programistycznego,
 ```
 sum = a + b--;
