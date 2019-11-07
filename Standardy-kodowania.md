@@ -37,6 +37,7 @@ void changeUsername(String newName) {
 class MyNewClass {
    private int length;
 }
+```
 * konstruktory powinny być deklarowane zawsze na początku, przed innymi metodami,
 ```
 class MyNewClass {
