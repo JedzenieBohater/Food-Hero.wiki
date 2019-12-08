@@ -89,7 +89,16 @@ if(a === 5)
 ```
 * w miarę możliwości należy deklarować zmienne za pomocą let lub const,
 ```
-const PI = 3.14;
+const PI = 3.14
+```
+* zakończenia instrukcji nie kończą się średnikiem,
+```
+const someObject = { name: 'Marek' }
+```
+* łańcuchy znaków pisane za pomocą pojedynczych apostrofów,
+```
+import Login from './Login'
+const login = 'kanapkaaa'
 ```
 * zasady nazewnictwa, odstępów i indentacji takie same jak w Javie.
 
